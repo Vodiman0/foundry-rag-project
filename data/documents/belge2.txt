@@ -1,0 +1,9 @@
+Faz 1: Temel Öğrenme (Hafta 1-2)
+ 
+Bu fazın amacı, projenin geri kalanında kullanılacak temel kavram ve araçları öğrenmek ve test etmektir.
+ 
+Hafta 1 içeriği: RAG kavramının öğrenilmesi, Microsoft Foundry Local'in Windows veya macOS üzerine kurulumu, kurulumu doğrulamak için basit bir "Hello Model" testinin yapılması, ve temel bir Python proje iskeletinin (main.py dosyası ve proje klasör yapısı) oluşturulması.
+ 
+Hafta 2 içeriği: Embedding üretme işleminin öğrenilmesi ve iki embedding vektörü arasında benzerlik hesaplama yönteminin (kosinüs benzerliği) uygulanması, SQLite veritabanı ile temel veri saklama ve sorgulama işlemlerinin öğrenilmesi, ve prompt mühendisliği üzerine ilk deneysel çalışmaların yapılması.
+ 
+Faz 1 Hedefi: Hafta 2'nin sonunda Foundry Local'in kurulu ve tam olarak çalışır durumda olması, embedding üretme ve SQLite ile veri saklama gibi kavramsal ve deneysel altyapının hazır hale getirilmiş olması beklenir. Bu faz tamamlandığında, öğrenci hem Foundry Local'in Python SDK'sını kullanabilir hem de temel bir veritabanı üzerinde veri okuma/yazma işlemleri yapabilir durumda olmalıdır.

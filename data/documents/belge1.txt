@@ -1,0 +1,15 @@
+Proje Genel Amacı
+
+Bu proje, Microsoft Foundry Local kullanarak tamamen çevrimdışı çalışan, yerel bir RAG (Retrieval-Augmented Generation) belge soru-cevap asistanı geliştirmeyi amaçlar. Sistem, küçük bir belge kümesi (ders notları, kılavuzlar, sıkça sorulan sorular gibi) üzerinde kullanıcıların sorduğu soruları yanıtlayabilecek şekilde tasarlanır ve çalışması için internete ihtiyaç duymaz.
+
+RAG mimarisinin temel mantığı üç adımdan oluşur: önce sorulan soruyla ilgili bilgi yerel belgelerden bulunur (retrieval), bulunan bu bilgi bir dil modeline bağlam olarak eklenir (augmentation), ve son olarak model bu bağlama dayanarak bir cevap üretir (generation). Bu proje bu üç adımı tamamen cihaz üzerinde, bulut veya harici sunuculara ihtiyaç duymadan gerçekleştirir.
+
+Kullanılacak Temel Teknolojiler
+
+Microsoft Foundry Local: Bulut veya GPU sunucusu gerektirmeyen, cihaz üzerinde büyük dil modellerini (LLM) çalıştırabilen hafif bir çalışma zamanı (runtime) ve yazılım geliştirme kiti (SDK). Proje boyunca Python üzerinden kullanılacaktır.
+
+Embedding ve Vektör Arama: Metinleri anlam taşıyan sayısal vektörlere dönüştürme işlemi ve bu vektörler arasında kosinüs benzerliği hesaplayarak en alakalı metin parçalarını bulma yöntemi.
+
+SQLite: Belge metinlerini ve bunlara ait embedding vektörlerini saklamak için kullanılan, sunucu gerektirmeyen, basit ve yerel bir veritabanı sistemi.
+
+Prompt Mühendisliği: Dil modelinin yalnızca kendisine verilen bağlamdan yararlanarak cevap vermesini, bağlamda yeterli bilgi yoksa "bilmiyorum" şeklinde yanıt vermesini sağlayan sistem ve kullanıcı komutlarının (prompt) tasarlanması.

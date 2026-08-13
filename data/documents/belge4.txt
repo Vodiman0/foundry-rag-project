@@ -1,0 +1,9 @@
+Faz 3: Test, Değerlendirme ve Dokümantasyon (Hafta 5-6)
+ 
+Bu faz, projenin güvenilirliğini kontrol etmeye, eksikleri gidermeye ve sonuçları sunulabilir hale getirmeye odaklanır.
+ 
+Hafta 5 içeriği: Sistemin işlevsel testlerinin yapılması; hem belgelerde cevabı bulunan sorularla hem de bulunmayan sorularla test edilmesi (sistemin doğru şekilde "bilmiyorum" diyebildiğinin doğrulanması). Ayrıca sistemin performansının kontrol edilmesi (yanıt süresinin yaklaşık 1 ile 3 saniye arasında olması beklenir), karşılaşılan hataların ayıklanması, ve öğrencinin kendi çalışmasını öz-değerlendirmesi bu haftanın parçasıdır.
+ 
+Hafta 6 içeriği: Proje raporunun veya README dosyasının yazılması, kodun temizlenip düzenlenmesi, projenin bir GitHub deposuna yüklenerek yayınlanması, ve final sunumu ile canlı demo hazırlığının yapılması. Sunumda problem tanımının, projenin özelliklerinin, canlı bir demo gösteriminin ve proje sürecinde öğrenilen derslerin yer alması beklenir.
+ 
+Faz 3 Hedefi: Projenin test edilmiş, dokümante edilmiş, GitHub üzerinde erişilebilir ve bir sunumla anlatılabilir hale getirilmiş olması ile proje tamamlanmış olur.

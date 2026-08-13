@@ -1,0 +1,9 @@
+Faz 2: Proje Geliştirme (Hafta 3-4)
+ 
+Bu fazda, Faz 1'de öğrenilen kavramlar bir araya getirilerek projenin çekirdek işlevselliği inşa edilir.
+ 
+Hafta 3 içeriği: Belgelerin küçük, anlamlı parçalara (chunk) bölünmesi, her parça için embedding üretilmesi, ve bu embedding'lerin SQLite veritabanına kaydedilmesi. Ayrıca, bir sorgu geldiğinde veritabanındaki tüm parçalar arasından en alakalı olanları bulan get_top_chunks() adlı fonksiyonun yazılması bu haftanın hedefidir.
+ 
+Hafta 4 içeriği: Yerel bir dil modelinin (örneğin Phi-3.5 Mini) projeye entegre edilmesi, retrieval ile bulunan bağlamı alıp modele gönderen ve cevap üreten answer_query() fonksiyonunun yazılması. Bu hafta ayrıca kullanıcı arayüzü seçiminin yapılması (komut satırı arayüzü, Streamlit veya Gradio tabanlı bir web arayüzü, ya da basit bir HTML ve JavaScript arayüzü), cevapların hangi kaynak belgeden geldiğinin gösterilmesi, ve bağlamda yeterli bilgi olmadığında modelin "bilmiyorum" şeklinde cevap vermesini sağlayan davranışın eklenmesi hedeflenir.
+ 
+Faz 2 Hedefi: Hafta 4'ün sonunda, kullanıcının bir soru sorup uçtan uca (belge arama, bağlam oluşturma, model cevabı) çalışan bir soru-cevap uygulamasına sahip olunması beklenir.

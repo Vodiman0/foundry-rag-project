@@ -1,0 +1,9 @@
+Öğrenciden Beklenen Çıktılar
+ 
+Bu proje kapsamında öğrenciden aşağıdaki adımları başarıyla tamamlaması beklenmektedir:
+ 
+Birincisi, Microsoft Foundry Local'i kendi bilgisayarına kurup çalışır hale getirmesi. İkincisi, belgeleri parçalara bölme, embedding üretme ve SQLite ile veri saklama adımlarından oluşan bir veri katmanı kurması. Üçüncüsü, kullanıcı sorgusuna göre en alakalı belge parçalarını bulan bir retrieval (bulma) fonksiyonu yazması. Dördüncüsü, yerel bir dil modeli ile entegrasyon yaparak uçtan uca çalışan bir RAG işlem hattı (pipeline) oluşturması.
+ 
+Beşincisi, en azından komut satırı üzerinden çalışan basit bir kullanıcı arayüzü eklemesi. Altıncısı, projeyi test etmesi, dokümante etmesi ve bir GitHub deposuna yayınlaması. Yedincisi ve son olarak, projesini bir demo veya sunum ile anlatabilir hale getirmesi.
+ 
+Projenin başarı ölçütü, sistemin belgelerde bulunan bilgilerle ilgili sorulara doğru ve tutarlı cevaplar verebilmesi, belgelerde bulunmayan konularda ise dürüstçe bilmediğini belirtebilmesidir. Ayrıca sistemin tamamen çevrimdışı, yani internet bağlantısı olmadan çalışabilmesi projenin temel gereksinimlerinden biridir.
